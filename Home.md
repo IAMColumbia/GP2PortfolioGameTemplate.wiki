@@ -1,6 +1,6 @@
 Welcome to the GP2PortfolioGame wiki!
 
-[Proposal]
+[[Proposal|Proposal]]
 
-Description Short
-Description Long
+[[Description Short]]
+[[Description Long]]
