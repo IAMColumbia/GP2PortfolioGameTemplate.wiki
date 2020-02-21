@@ -1,1 +1,1 @@
-Placeholder for propsal
+Placeholder for proposal
